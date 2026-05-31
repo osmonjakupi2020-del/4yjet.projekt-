@@ -1,0 +1,242 @@
+/**Osman Jakupi**/
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#f6f6f6;
+    color:#222;
+}
+
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 8%;
+    background: rgba(15, 15, 15, 0.95); /* Sleek translucent glass effect */
+    backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(245, 197, 66, 0.1); /* Subtle gold accent border */
+}
+
+nav h1 {
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: #f5c542; /* Gold */
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    gap: 30px; /* Modern spacing */
+    list-style: none;
+}
+
+nav a {
+    text-decoration: none;
+    color: #e6e6e6;
+    font-size: 15px;
+    font-weight: 500;
+    text-transform: uppercase; /* Cleaner, modern look */
+    letter-spacing: 0.5px;
+    position: relative; /* Needed for the hover underline effect */
+    padding: 5px 0;
+    transition: color 0.3s ease;
+}
+
+/* Modern sliding underline effect on hover */
+nav a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: #f5c542;
+    transition: width 0.3s ease;
+}
+
+nav a:hover {
+    color: #f5c542;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+/* ==========================================
+   HERO (UNTOUCHED)
+   ========================================== */
+.ballina{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+
+    height:90vh;
+
+    padding:0 20px;
+
+    color:#ffffff;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+    url("https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba");
+
+    background-size:cover;
+    background-position:center;
+}
+
+.ballina h2{
+    font-size:48px;
+    margin-bottom:10px;
+    color:#ffffff;
+}
+
+.ballina p{
+    font-size:18px;
+    max-width:600px;
+    margin-bottom:20px;
+    color:#e6e6e6;
+}
+
+/* BUTTON (UNTOUCHED) */
+.ballina button{
+    padding:14px 35px;
+    border:none;
+    border-radius:30px;
+    background:#f5c542;
+    color:#111;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.ballina button:hover{
+    transform:scale(1.05);
+    background:#ffffff;
+    color:#111;
+}
+
+/* SECTIONS (UNTOUCHED) */
+section{
+    padding:60px 10%;
+}
+
+section h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:#111;
+}
+
+/* CARDS (UNTOUCHED) */
+.karta{
+    background:white;
+    max-width:600px;
+    margin:20px auto;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.karta h3{
+    color:#111;
+}
+
+.karta p{
+    color:#555;
+}
+
+.karta:hover{
+    transform:translateY(-8px);
+}
+
+/* FORM (UNTOUCHED) */
+form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+    max-width:500px;
+    margin:auto;
+}
+
+input, textarea{
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:10px;
+    color:#111;
+}
+
+textarea{
+    height:120px;
+    resize:none;
+}
+
+form button{
+    padding:12px;
+    border:none;
+    background:#111;
+    color:white;
+    border-radius:10px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+form button:hover{
+    background:#f5c542;
+    color:#111;
+}
+
+/* FOOTER (UNTOUCHED) */
+footer{
+    text-align:center;
+    padding:20px;
+    background:#0f0f0f;
+    color:#f1f1f1;
+    margin-top:40px;
+}
+
+/* ==========================================
+   RESPONSIVE MEDIA QUERIES (UPDATED FOR NAVBAR)
+   ========================================== */
+@media (max-width:900px){
+    /* Keeping the layout clean and readable on tablets */
+    nav {
+        padding: 15px 5%;
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+    
+    nav a {
+        font-size: 13px;
+    }
+
+    .ballina h2{
+        font-size:32px;
+    }
+}
+
+@media (max-width:600px){
+    section{
+        padding:40px 20px;
+    }
+
+    .ballina{
+        height:80vh;
+    }
+
+    .ballina h2{
+        font-size:26px;
+    }
+}
